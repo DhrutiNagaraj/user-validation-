@@ -1,0 +1,40 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(to right, rgb(253, 149, 241), rgb(172, 241, 251));
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+    background-color: rgba(67, 148, 242, 0.3);
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    text-align: center;
+}
+
+h2{
+    margin-bottom: 20px;
+}
+
+input{
+    width:220px;
+    padding:8px;
+    margin: 8px 0;
+    border: 1px solid rgba(10, 8, 15, 0.844);
+}
+
+button{
+    width:100%;
+    padding:5px;
+    color: white;
+    background-color: rgb(97, 107, 219);
+    border-radius: 4px;
+    margin-top: 10px;
+    border:none;
+    cursor:pointer;
+
+}
